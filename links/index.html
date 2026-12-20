@@ -1,826 +1,299 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="zh-CN" data-lang="zh" data-title-zh="乙醚 · 一点点关于我" data-title-en="Ether · About me">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>乙醚 · 一点点关于我</title>
 <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Quicksand:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500;1,6..96,600&family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="../css/common.css">
 </head>
 <body>
-<div class="wrap">
 
-  <!-- HERO TICKET -->
-  <div class="hero">
-    <div class="hero-top">
-      <span>🎫 入场券</span>
-      <span>NO. 1METHER</span>
-    </div>
-    <div class="hero-main">
-      <div class="avatar">
-        <img src="../images/avatar.jpg" alt="乙醚">
-      </div>
-      <div class="hero-id">
-        <div class="name">乙醚</div>
-        <div class="role">GENERAL ADMISSION · 普通网友</div>
-      </div>
-    </div>
-    <div class="tear"></div>
-    <div class="hero-bio">
-      <div class="flags">你好！叫我乙醚就好！🇨🇳 → 🇺🇸</div>
-      <div class="hero-tags">
-        <span>INFP</span>
-        <span>程序员</span>
-        <span>同人女</span>
-      </div>
-    </div>
+<header class="page">
+  <div class="top">
+    <span class="id"><span class="zh">乙醚</span><span class="en" lang="en">Ether</span><small>1mether.me</small></span>
+    <button type="button" class="lang" id="lang" aria-label="切换语言 / Switch language"><span class="zh">EN</span><span class="en" lang="en">中文</span></button>
   </div>
+</header>
 
-  <div class="barcode">
-    <span>·</span><span>✦</span><span>·</span><span>✧</span><span>·</span><span>✦</span><span>·</span>
-  </div>
+<main class="page">
+
+  <section class="hello">
+    <div>
+      <p class="hi"><span class="zh">你好！</span><span class="en" lang="en">Hi there!</span></p>
+      <h1><span class="zh">叫我乙醚就好。</span><span class="en" lang="en">Just call me Ether.</span></h1>
+      <p class="me"><span class="zh"><b>INFP</b>，<b>程序员</b>，<b>同人女</b>。从中国搬到了美国。</span><span class="en" lang="en"><b>INFP</b>, <b>programmer</b>, <b>fanfic writer</b>. Moved from China to the US.</span></p>
+    </div>
+    <img src="../images/avatar.jpg" alt="乙醚">
+  </section>
 
   <!-- SOCIAL LINKS -->
-  <div class="section-head"><h2 class="cjk">💌 主要社媒</h2></div>
-  <a class="ticket-link" href="https://weibo.com/u/1864422312" target="_blank" rel="noopener">
-      <span class="tl-code">WB</span>
-      <span class="tl-body">
-        <span class="tl-name">微博</span>
-        <span class="tl-desc">互fo私信我一下喔 w</span>
-      </span>
-      <span class="tl-arrow">→</span>
-    </a>
-<a class="ticket-link" href="https://www.threads.com/@1mether" target="_blank" rel="noopener">
-      <span class="tl-code">TH</span>
-      <span class="tl-body">
-        <span class="tl-name">Threads</span>
-        <span class="tl-desc">废文中转站</span>
-      </span>
-      <span class="tl-arrow">→</span>
-    </a>
-<a class="ticket-link" href="https://t.me/ethersdaily" target="_blank" rel="noopener">
-      <span class="tl-code">TG</span>
-      <span class="tl-body">
-        <span class="tl-name">Telegram</span>
-        <span class="tl-desc">比废文更琐碎的日常</span>
-      </span>
-      <span class="tl-arrow">→</span>
-    </a>
-<a class="ticket-link" href="https://blog.1mether.me/" target="_blank" rel="noopener">
-      <span class="tl-code">BLOG</span>
-      <span class="tl-body">
-        <span class="tl-name">博客</span>
-        <span class="tl-desc">长草了 T T</span>
-      </span>
-      <span class="tl-arrow">→</span>
-    </a>
-<a class="ticket-link" href="https://pome.vip/enj6M7Xe" target="_blank" rel="noopener">
-      <span class="tl-code">QA</span>
-      <span class="tl-body">
-        <span class="tl-name">提问箱</span>
-        <span class="tl-desc">欢迎留言！</span>
-      </span>
-      <span class="tl-arrow">→</span>
-    </a>
+  <div class="credits">
+    <a href="https://weibo.com/u/1864422312" target="_blank" rel="noopener"><b><span class="zh">微博</span><span class="en" lang="en">Weibo</span></b><span><span class="zh">互fo私信我一下喔 w</span><span class="en" lang="en">Followed you? DM me so I can follow back</span></span></a>
+    <a href="https://www.threads.com/@1mether" target="_blank" rel="noopener"><b>Threads</b><span><span class="zh">废文中转站</span><span class="en" lang="en">Where random posts pass through</span></span></a>
+    <a href="https://t.me/ethersdaily" target="_blank" rel="noopener"><b>Telegram</b><span><span class="zh">比废文更琐碎的日常</span><span class="en" lang="en">Even smaller bits of everyday life</span></span></a>
+    <a href="https://blog.1mether.me/" target="_blank" rel="noopener"><b><span class="zh">博客</span><span class="en" lang="en">Blog</span></b><span><span class="zh">长草了 T T</span><span class="en" lang="en">Overgrown lately T T</span></span></a>
+    <a href="https://pome.vip/enj6M7Xe" target="_blank" rel="noopener"><b><span class="zh">提问箱</span><span class="en" lang="en">Ask me</span></b><span><span class="zh">欢迎留言！</span><span class="en" lang="en">Leave me a message!</span></span></a>
+  </div>
 
   <!-- OSHI -->
-  <div class="section-head"><h2 class="cjk">✨ 推し是星星</h2></div>
-  <div class="section-sub">是跨越千里也要去见的人</div>
-  <div class="badges">
-    <div class="badge">
-      <img class="badge-photo" src="../images/oshi-taiki.jpg" alt="佐藤大树">
-      <span class="badge-text">
-        <span class="badge-group">佐藤大树</span>
-        <span class="badge-person">EXILE / FANTASTICS</span>
-      </span>
+  <section>
+    <div class="h-sec">
+      <h2><span class="zh">推し是星星</span><span class="en" lang="en">My oshi are stars</span></h2>
+    <p><span class="zh">是跨越千里也要去见的人</span><span class="en" lang="en">People I would cross an ocean to see</span></p>
     </div>
-<div class="badge">
-      <img class="badge-photo" src="../images/oshi-milet.jpg" alt="milet">
-      <span class="badge-text">
-        <span class="badge-group">milet</span>
-        
-      </span>
+    <div class="body">
+      <div class="cast">
+        <figure><img src="../images/oshi-taiki.jpg" alt="佐藤大树" loading="lazy"><figcaption><b><span class="zh">佐藤大树</span><span class="en" lang="en">Taiki Sato</span></b><span>EXILE / FANTASTICS</span></figcaption></figure>
+        <figure><img src="../images/oshi-milet.jpg" alt="milet" loading="lazy"><figcaption><b>milet</b><span>singer</span></figcaption></figure>
+        <figure><img src="../images/oshi-skno.jpg" alt="SEKAI NO OWARI" loading="lazy"><figcaption><b>SEKAI NO OWARI</b><span>band</span></figcaption></figure>
+        <figure><img src="../images/oshi-yamamoto.jpg" alt="山本由伸" loading="lazy"><figcaption><b><span class="zh">山本由伸</span><span class="en" lang="en">Yoshinobu Yamamoto</span></b><span>LA Dodgers</span></figcaption></figure>
+      </div>
     </div>
-<div class="badge">
-      <img class="badge-photo" src="../images/oshi-skno.jpg" alt="SEKAI NO OWARI">
-      <span class="badge-text">
-        <span class="badge-group">SEKAI NO OWARI</span>
-        
-      </span>
-    </div>
-<div class="badge">
-      <img class="badge-photo" src="../images/oshi-yamamoto.jpg" alt="山本由伸">
-      <span class="badge-text">
-        <span class="badge-group">山本由伸</span>
-        <span class="badge-person">LA Dodgers</span>
-      </span>
-    </div>
-  </div>
+  </section>
 
-  <!-- LOGS -->
-  <div class="section-head"><h2 class="cjk">🎟️ 参战记录</h2></div>
-  <div class="section-sub">感受奇迹的瞬间</div>
-
-  <details class="log">
-    <summary>
-      <span class="log-meta">演唱会<span class="log-count">33</span></span>
-      <span class="chev">▸</span>
-    </summary>
-    <div class="log-rows">
-      <div class="row">
-      <span class="row-date">2023.03.02</span>
-      <span class="row-title">林宥嘉</span>
-      <span class="row-venue">San Jose Center for the Performing Arts</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.04.16</span>
-      <span class="row-title">RADWIMPS</span>
-      <span class="row-venue">San Jose Civic</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.06.13</span>
-      <span class="row-title">TWICE</span>
-      <span class="row-venue">Oakland Arena</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.08.05–06</span>
-      <span class="row-title">HITC</span>
-      <span class="row-venue">Rose Bowl</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.10.28</span>
-      <span class="row-title">milet</span>
-      <span class="row-venue">広島文化学園HBGホール</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.11.20</span>
-      <span class="row-title">Everglow</span>
-      <span class="row-venue">The Warfield</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.03.16</span>
-      <span class="row-title">IVE</span>
-      <span class="row-venue">Oakland Arena</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.03.29</span>
-      <span class="row-title">Ado</span>
-      <span class="row-venue">Peacock Theater</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.04.21</span>
-      <span class="row-title">YOASOBI</span>
-      <span class="row-venue">The Warfield</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.06.08</span>
-      <span class="row-title">ITZY</span>
-      <span class="row-venue">Oakland Arena</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.07.11</span>
-      <span class="row-title">NAOTO</span>
-      <span class="row-venue">名古屋国際会議場</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.07.12–13</span>
-      <span class="row-title">SEKAI NO OWARI</span>
-      <span class="row-venue">名古屋市国際展示場</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.07.14–15</span>
-      <span class="row-title">FANTASTICS</span>
-      <span class="row-venue">幕張メッセ</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.09.08</span>
-      <span class="row-title">(G)I-DLE</span>
-      <span class="row-venue">Oakland Arena</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.10.08</span>
-      <span class="row-title">XG</span>
-      <span class="row-venue">Bill Graham Civic Auditorium</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.11.30–12.01</span>
-      <span class="row-title">milet</span>
-      <span class="row-venue">台北流行音樂中心</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.12.10</span>
-      <span class="row-title">Kiss of Life</span>
-      <span class="row-venue">The Warfield</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.03.16</span>
-      <span class="row-title">matsuri'25</span>
-      <span class="row-venue">Peacock Theater</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.03.29</span>
-      <span class="row-title">Mayday</span>
-      <span class="row-venue">Allegiant Stadium</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.04.06</span>
-      <span class="row-title">米津玄师</span>
-      <span class="row-venue">Youtube Theater</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.04.15</span>
-      <span class="row-title">羊文学</span>
-      <span class="row-venue">August Hall</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.05.16</span>
-      <span class="row-title">ONE OK ROCK</span>
-      <span class="row-venue">Bill Graham Civic Auditorium</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.05.28</span>
-      <span class="row-title">あいみょん</span>
-      <span class="row-venue">さいたまスーパーアリーナ</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.05.29</span>
-      <span class="row-title">SEKAI NO OWARI</span>
-      <span class="row-venue">Zepp Nagoya</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.05.30–06.01</span>
-      <span class="row-title">EXILE</span>
-      <span class="row-venue">ワールド記念ホール</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.07.13</span>
-      <span class="row-title">Ado</span>
-      <span class="row-venue">SAP Center</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.12.26</span>
-      <span class="row-title">UVERworld vs. SEKAI NO OWARI</span>
-      <span class="row-venue">日本武道館</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.12.27–28</span>
-      <span class="row-title">EXILE</span>
-      <span class="row-venue">バンテリンドーム ナゴヤ</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.01.18</span>
-      <span class="row-title">TWICE</span>
-      <span class="row-venue">Oakland Arena</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.02.14</span>
-      <span class="row-title">milet</span>
-      <span class="row-venue">日本武道館</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.05.16</span>
-      <span class="row-title">Zigpangu</span>
-      <span class="row-venue">Rose Bowl</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.08.15–16</span>
-      <span class="row-title">SEKAI NO OWARI</span>
-      <span class="row-venue">東京ドーム</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.09.23</span>
-      <span class="row-title">LE SSERAFIM</span>
-      <span class="row-venue">SAP Center</span>
-    </div>
-    </div>
-  </details>
-
-  <details class="log">
-    <summary>
-      <span class="log-meta">剧场<span class="log-count">64</span></span>
-      <span class="chev">▸</span>
-    </summary>
-    <div class="log-rows">
-      <div class="row">
-      <span class="row-date">2021.08.25</span>
-      <span class="row-title">Hamilton</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2021.11.02</span>
-      <span class="row-title">My Fair Lady</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2022.04.20</span>
-      <span class="row-title">Rent</span>
-      <span class="row-venue">Carmel-by-the-Sea</span>
-    </div>
-<div class="row">
-      <span class="row-date">2022.06.08</span>
-      <span class="row-title">Dear Evan Hansen</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2022.06.21</span>
-      <span class="row-title">Hadestown</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2022.07.14</span>
-      <span class="row-title">Come From Away</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2022.07.17</span>
-      <span class="row-title">Prom</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2022.08.19</span>
-      <span class="row-title">Lion King</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2022.11.23</span>
-      <span class="row-title">Frozen</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.01.31</span>
-      <span class="row-title">Dear Evan Hansen</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.02.15</span>
-      <span class="row-title">Dear Evan Hansen</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.06.17</span>
-      <span class="row-title">The Book of Mormon</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.06.28</span>
-      <span class="row-title">Parade</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.06.29</span>
-      <span class="row-title">Kimberly Akimbo</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.07.01</span>
-      <span class="row-title">Sleep No More</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.07.01</span>
-      <span class="row-title">Six</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.07.08</span>
-      <span class="row-title">Les Misérables</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.07.13</span>
-      <span class="row-title">Les Misérables</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.09.27</span>
-      <span class="row-title">Hadestown</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.10.21</span>
-      <span class="row-title">Les Misérables</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.11.16</span>
-      <span class="row-title">红与黑</span>
-      <span class="row-venue">上海</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.02.24</span>
-      <span class="row-title">Chicago</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.05.22</span>
-      <span class="row-title">Stereophonic</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.05.23</span>
-      <span class="row-title">Suffs</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.05.27</span>
-      <span class="row-title">Sleep No More</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.06.01</span>
-      <span class="row-title">tick, tick… BOOM!</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.06.06</span>
-      <span class="row-title">The Lehman Trilogy</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.06.16</span>
-      <span class="row-title">The Lehman Trilogy</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.06.22</span>
-      <span class="row-title">Company</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.09.05</span>
-      <span class="row-title">Wicked</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.09.14</span>
-      <span class="row-title">Private Lives</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.11.02</span>
-      <span class="row-title">The Play That Goes Wrong</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.11.23</span>
-      <span class="row-title">Come From Away</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.11.26</span>
-      <span class="row-title">A Whynot Christmas Carol</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.12.07</span>
-      <span class="row-title">Nutcracker</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.12.17</span>
-      <span class="row-title">Hamilton</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.02.03</span>
-      <span class="row-title">Nobody Loves You</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.03.18</span>
-      <span class="row-title">The Cher Show</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.04.16</span>
-      <span class="row-title">Six</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.06.07</span>
-      <span class="row-title">Next to Normal</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.07.05</span>
-      <span class="row-title">&Juliet</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.09.20</span>
-      <span class="row-title">Shucked</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.09.21</span>
-      <span class="row-title">9 to 5</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.11.01</span>
-      <span class="row-title">Suffs</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.11.08</span>
-      <span class="row-title">Maybe Happy Ending</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.11.09</span>
-      <span class="row-title">Hamilton</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.11.15</span>
-      <span class="row-title">Stereophonic</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.11.29</span>
-      <span class="row-title">Kinky Boots</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.02.08</span>
-      <span class="row-title">Little Women</span>
-      <span class="row-venue">Saratoga</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.02.28</span>
-      <span class="row-title">The Notebook</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.02.28</span>
-      <span class="row-title">All Things Equal</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.03.07</span>
-      <span class="row-title">Paranormal Activity</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.03.14</span>
-      <span class="row-title">SPAMALOT</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.03.14</span>
-      <span class="row-title">||:GIRLS:||:CHANCE:||:MUSIC:||</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.03.24</span>
-      <span class="row-title">Primary Trust</span>
-      <span class="row-venue">Palo Alto</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.05.02</span>
-      <span class="row-title">HAMNET</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.05.13</span>
-      <span class="row-title">Hell's Kitchen</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.05.30</span>
-      <span class="row-title">Mean Girls</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.07.22</span>
-      <span class="row-title">The Employee Dharma Handbook</span>
-      <span class="row-venue">Palo Alto</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.07.25</span>
-      <span class="row-title">Beauty and the Beast</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.08.22</span>
-      <span class="row-title">Urinetown</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.09.20</span>
-      <span class="row-title">Legally Blonde</span>
-      <span class="row-venue">Berkeley</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.09.29</span>
-      <span class="row-title">North by Northwest</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.11.07</span>
-      <span class="row-title">Once Upon a One More Time</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-    </div>
-  </details>
-
-  <details class="log">
-    <summary>
-      <span class="log-meta">喜剧<span class="log-count">10</span></span>
-      <span class="chev">▸</span>
-    </summary>
-    <div class="log-rows">
-      <div class="row">
-      <span class="row-date">2022.01.21</span>
-      <span class="row-title">Ronny Chieng</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.05.11</span>
-      <span class="row-title">Taylor Tomlinson</span>
-      <span class="row-venue">Oakland</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.10.10</span>
-      <span class="row-title">德云社</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2023.12.16</span>
-      <span class="row-title">Ali Wong</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.05.11</span>
-      <span class="row-title">Daniel Sloss</span>
-      <span class="row-venue">Santa Rosa</span>
-    </div>
-<div class="row">
-      <span class="row-date">2024.10.18</span>
-      <span class="row-title">Ronny Chieng</span>
-      <span class="row-venue">San Jose</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.09.13</span>
-      <span class="row-title">Taylor Tomlinson</span>
-      <span class="row-venue">Oakland</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.11.08</span>
-      <span class="row-title">Daniel Sloss</span>
-      <span class="row-venue">New York</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.09.26</span>
-      <span class="row-title">杨蒙恩</span>
-      <span class="row-venue">San Mateo</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.10.17</span>
-      <span class="row-title">Daniel Sloss</span>
-      <span class="row-venue">San Francisco</span>
-    </div>
-    </div>
-  </details>
-
-  <details class="log">
-    <summary>
-      <span class="log-meta">球赛<span class="log-count">9</span></span>
-      <span class="chev">▸</span>
-    </summary>
-    <div class="log-rows">
-      <div class="row">
-      <span class="row-date">2025.04.30</span>
-      <span class="row-title">Marlins @ Dodgers</span>
-      <span class="row-venue">Dodger Stadium</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.06.19</span>
-      <span class="row-title">Padres @ Dodgers</span>
-      <span class="row-venue">Dodger Stadium</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.07.13</span>
-      <span class="row-title">Dodgers @ Giants</span>
-      <span class="row-venue">Oracle Park</span>
-    </div>
-<div class="row">
-      <span class="row-date">2025.09.14</span>
-      <span class="row-title">Dodgers @ Giants</span>
-      <span class="row-venue">Oracle Park</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.04.13</span>
-      <span class="row-title">Mets @ Dodgers</span>
-      <span class="row-venue">UNIQLO Field at Dodger Stadium</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.04.21</span>
-      <span class="row-title">Dodgers @ Giants</span>
-      <span class="row-venue">Oracle Park</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.04.22</span>
-      <span class="row-title">Dodgers @ Giants</span>
-      <span class="row-venue">Oracle Park</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.05.17</span>
-      <span class="row-title">Dodgers @ Angels</span>
-      <span class="row-venue">Angel Stadium</span>
-    </div>
-<div class="row">
-      <span class="row-date">2026.11.23</span>
-      <span class="row-title">Jazz @ Lakers</span>
-      <span class="row-venue">Crypto.com Arena</span>
-    </div>
-    </div>
-  </details>
+  <!-- SHOW LOG: add a show as one <li>; newest first. data-k = concert | theatre | comedy | ball -->
+  <section>
+    <div class="h-sec">
+      <h2><span class="zh">参战记录</span><span class="en" lang="en">Show log</span></h2>
+    <p><span class="zh">感受奇迹的瞬间。<span data-since></span> 年至今，<span data-total></span> 场。</span><span class="en" lang="en">Moments of magic: <span data-total></span> shows since <span data-since></span>.</span></p>
+    </div>
+    <div class="body">
+      <div class="filters" role="group" aria-label="按类型筛选 / Filter">
+      <button type="button" data-k="all" aria-pressed="true"><i></i><span class="zh">全部</span><span class="en" lang="en">All</span> <em></em></button>
+      <button type="button" data-k="concert" aria-pressed="false" style="--c:var(--c-concert)"><i></i><span class="zh">演唱会</span><span class="en" lang="en">Concerts</span> <em></em></button>
+      <button type="button" data-k="theatre" aria-pressed="false" style="--c:var(--c-theatre)"><i></i><span class="zh">剧场</span><span class="en" lang="en">Theater</span> <em></em></button>
+      <button type="button" data-k="comedy" aria-pressed="false" style="--c:var(--c-comedy)"><i></i><span class="zh">喜剧</span><span class="en" lang="en">Comedy</span> <em></em></button>
+      <button type="button" data-k="ball" aria-pressed="false" style="--c:var(--c-ball)"><i></i><span class="zh">球赛</span><span class="en" lang="en">Ball games</span> <em></em></button>
+      </div>
+      <div class="season" id="season" aria-hidden="true"></div>
+      <ul class="list" id="list">
+      <li data-k="ball"><time>2026.11.23</time><span><b>Jazz @ Lakers</b><small>Crypto.com Arena</small></span></li>
+      <li data-k="theatre"><time>2026.11.07</time><span><b>Once Upon a One More Time</b><small>San Francisco</small></span></li>
+      <li data-k="comedy"><time>2026.10.17</time><span><b>Daniel Sloss</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2026.09.29</time><span><b>North by Northwest</b><small>San Francisco</small></span></li>
+      <li data-k="comedy"><time>2026.09.26</time><span><b><span class="zh">杨蒙恩</span><span class="en" lang="en">Yang Mengen</span></b><small>San Mateo</small></span></li>
+      <li data-k="concert"><time>2026.09.23</time><span><b>LE SSERAFIM</b><small>SAP Center</small></span></li>
+      <li data-k="theatre"><time>2026.09.20</time><span><b>Legally Blonde</b><small>Berkeley</small></span></li>
+      <li data-k="theatre"><time>2026.08.22</time><span><b>Urinetown</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2026.08.15–16</time><span><b>SEKAI NO OWARI</b><small>東京ドーム</small></span></li>
+      <li data-k="theatre"><time>2026.07.25</time><span><b>Beauty and the Beast</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2026.07.22</time><span><b>The Employee Dharma Handbook</b><small>Palo Alto</small></span></li>
+      <li data-k="theatre"><time>2026.05.30</time><span><b>Mean Girls</b><small>San Francisco</small></span></li>
+      <li data-k="ball"><time>2026.05.17</time><span><b>Dodgers @ Angels</b><small>Angel Stadium</small></span></li>
+      <li data-k="concert"><time>2026.05.16</time><span><b>Zigpangu</b><small>Rose Bowl</small></span></li>
+      <li data-k="theatre"><time>2026.05.13</time><span><b>Hell&#x27;s Kitchen</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2026.05.02</time><span><b>HAMNET</b><small>San Francisco</small></span></li>
+      <li data-k="ball"><time>2026.04.22</time><span><b>Dodgers @ Giants</b><small>Oracle Park</small></span></li>
+      <li data-k="ball"><time>2026.04.21</time><span><b>Dodgers @ Giants</b><small>Oracle Park</small></span></li>
+      <li data-k="ball"><time>2026.04.13</time><span><b>Mets @ Dodgers</b><small>UNIQLO Field at Dodger Stadium</small></span></li>
+      <li data-k="theatre"><time>2026.03.24</time><span><b>Primary Trust</b><small>Palo Alto</small></span></li>
+      <li data-k="theatre"><time>2026.03.14</time><span><b>SPAMALOT</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2026.03.14</time><span><b>||:GIRLS:||:CHANCE:||:MUSIC:||</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2026.03.07</time><span><b>Paranormal Activity</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2026.02.28</time><span><b>The Notebook</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2026.02.28</time><span><b>All Things Equal</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2026.02.14</time><span><b>milet</b><small>日本武道館</small></span></li>
+      <li data-k="theatre"><time>2026.02.08</time><span><b>Little Women</b><small>Saratoga</small></span></li>
+      <li data-k="concert"><time>2026.01.18</time><span><b>TWICE</b><small>Oakland Arena</small></span></li>
+      <li data-k="concert"><time>2025.12.27–28</time><span><b>EXILE</b><small>バンテリンドーム ナゴヤ</small></span></li>
+      <li data-k="concert"><time>2025.12.26</time><span><b>UVERworld vs. SEKAI NO OWARI</b><small>日本武道館</small></span></li>
+      <li data-k="theatre"><time>2025.11.29</time><span><b>Kinky Boots</b><small>San Jose</small></span></li>
+      <li data-k="theatre"><time>2025.11.15</time><span><b>Stereophonic</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2025.11.09</time><span><b>Hamilton</b><small>New York</small></span></li>
+      <li data-k="theatre"><time>2025.11.08</time><span><b>Maybe Happy Ending</b><small>New York</small></span></li>
+      <li data-k="comedy"><time>2025.11.08</time><span><b>Daniel Sloss</b><small>New York</small></span></li>
+      <li data-k="theatre"><time>2025.11.01</time><span><b>Suffs</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2025.09.21</time><span><b>9 to 5</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2025.09.20</time><span><b>Shucked</b><small>San Francisco</small></span></li>
+      <li data-k="ball"><time>2025.09.14</time><span><b>Dodgers @ Giants</b><small>Oracle Park</small></span></li>
+      <li data-k="comedy"><time>2025.09.13</time><span><b>Taylor Tomlinson</b><small>Oakland</small></span></li>
+      <li data-k="concert"><time>2025.07.13</time><span><b>Ado</b><small>SAP Center</small></span></li>
+      <li data-k="ball"><time>2025.07.13</time><span><b>Dodgers @ Giants</b><small>Oracle Park</small></span></li>
+      <li data-k="theatre"><time>2025.07.05</time><span><b>&amp;Juliet</b><small>San Francisco</small></span></li>
+      <li data-k="ball"><time>2025.06.19</time><span><b>Padres @ Dodgers</b><small>Dodger Stadium</small></span></li>
+      <li data-k="theatre"><time>2025.06.07</time><span><b>Next to Normal</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2025.05.30–06.01</time><span><b>EXILE</b><small>ワールド記念ホール</small></span></li>
+      <li data-k="concert"><time>2025.05.29</time><span><b>SEKAI NO OWARI</b><small>Zepp Nagoya</small></span></li>
+      <li data-k="concert"><time>2025.05.28</time><span><b><span class="zh">あいみょん</span><span class="en" lang="en">Aimyon</span></b><small>さいたまスーパーアリーナ</small></span></li>
+      <li data-k="concert"><time>2025.05.16</time><span><b>ONE OK ROCK</b><small>Bill Graham Civic Auditorium</small></span></li>
+      <li data-k="ball"><time>2025.04.30</time><span><b>Marlins @ Dodgers</b><small>Dodger Stadium</small></span></li>
+      <li data-k="theatre"><time>2025.04.16</time><span><b>Six</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2025.04.15</time><span><b><span class="zh">羊文学</span><span class="en" lang="en">Hitsujibungaku</span></b><small>August Hall</small></span></li>
+      <li data-k="concert"><time>2025.04.06</time><span><b><span class="zh">米津玄师</span><span class="en" lang="en">Kenshi Yonezu</span></b><small>Youtube Theater</small></span></li>
+      <li data-k="concert"><time>2025.03.29</time><span><b>Mayday</b><small>Allegiant Stadium</small></span></li>
+      <li data-k="theatre"><time>2025.03.18</time><span><b>The Cher Show</b><small>San Jose</small></span></li>
+      <li data-k="concert"><time>2025.03.16</time><span><b>matsuri&#x27;25</b><small>Peacock Theater</small></span></li>
+      <li data-k="theatre"><time>2025.02.03</time><span><b>Nobody Loves You</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2024.12.17</time><span><b>Hamilton</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2024.12.10</time><span><b>Kiss of Life</b><small>The Warfield</small></span></li>
+      <li data-k="theatre"><time>2024.12.07</time><span><b>Nutcracker</b><small>San Jose</small></span></li>
+      <li data-k="concert"><time>2024.11.30–12.01</time><span><b>milet</b><small>台北流行音樂中心</small></span></li>
+      <li data-k="theatre"><time>2024.11.26</time><span><b>A Whynot Christmas Carol</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2024.11.23</time><span><b>Come From Away</b><small>San Jose</small></span></li>
+      <li data-k="theatre"><time>2024.11.02</time><span><b>The Play That Goes Wrong</b><small>San Francisco</small></span></li>
+      <li data-k="comedy"><time>2024.10.18</time><span><b>Ronny Chieng</b><small>San Jose</small></span></li>
+      <li data-k="concert"><time>2024.10.08</time><span><b>XG</b><small>Bill Graham Civic Auditorium</small></span></li>
+      <li data-k="theatre"><time>2024.09.14</time><span><b>Private Lives</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2024.09.08</time><span><b>(G)I-DLE</b><small>Oakland Arena</small></span></li>
+      <li data-k="theatre"><time>2024.09.05</time><span><b>Wicked</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2024.07.14–15</time><span><b>FANTASTICS</b><small>幕張メッセ</small></span></li>
+      <li data-k="concert"><time>2024.07.12–13</time><span><b>SEKAI NO OWARI</b><small>名古屋市国際展示場</small></span></li>
+      <li data-k="concert"><time>2024.07.11</time><span><b>NAOTO</b><small>名古屋国際会議場</small></span></li>
+      <li data-k="theatre"><time>2024.06.22</time><span><b>Company</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2024.06.16</time><span><b>The Lehman Trilogy</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2024.06.08</time><span><b>ITZY</b><small>Oakland Arena</small></span></li>
+      <li data-k="theatre"><time>2024.06.06</time><span><b>The Lehman Trilogy</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2024.06.01</time><span><b>tick, tick… BOOM!</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2024.05.27</time><span><b>Sleep No More</b><small>New York</small></span></li>
+      <li data-k="theatre"><time>2024.05.23</time><span><b>Suffs</b><small>New York</small></span></li>
+      <li data-k="theatre"><time>2024.05.22</time><span><b>Stereophonic</b><small>New York</small></span></li>
+      <li data-k="comedy"><time>2024.05.11</time><span><b>Daniel Sloss</b><small>Santa Rosa</small></span></li>
+      <li data-k="concert"><time>2024.04.21</time><span><b>YOASOBI</b><small>The Warfield</small></span></li>
+      <li data-k="concert"><time>2024.03.29</time><span><b>Ado</b><small>Peacock Theater</small></span></li>
+      <li data-k="concert"><time>2024.03.16</time><span><b>IVE</b><small>Oakland Arena</small></span></li>
+      <li data-k="theatre"><time>2024.02.24</time><span><b>Chicago</b><small>San Jose</small></span></li>
+      <li data-k="comedy"><time>2023.12.16</time><span><b>Ali Wong</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2023.11.20</time><span><b>Everglow</b><small>The Warfield</small></span></li>
+      <li data-k="theatre"><time>2023.11.16</time><span><b><span class="zh">红与黑</span><span class="en" lang="en">Le Rouge et le Noir</span></b><small>上海</small></span></li>
+      <li data-k="concert"><time>2023.10.28</time><span><b>milet</b><small>広島文化学園HBGホール</small></span></li>
+      <li data-k="theatre"><time>2023.10.21</time><span><b>Les Misérables</b><small>San Jose</small></span></li>
+      <li data-k="comedy"><time>2023.10.10</time><span><b><span class="zh">德云社</span><span class="en" lang="en">Deyunshe</span></b><small>San Jose</small></span></li>
+      <li data-k="theatre"><time>2023.09.27</time><span><b>Hadestown</b><small>San Jose</small></span></li>
+      <li data-k="concert"><time>2023.08.05–06</time><span><b>HITC</b><small>Rose Bowl</small></span></li>
+      <li data-k="theatre"><time>2023.07.13</time><span><b>Les Misérables</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2023.07.08</time><span><b>Les Misérables</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2023.07.01</time><span><b>Sleep No More</b><small>New York</small></span></li>
+      <li data-k="theatre"><time>2023.07.01</time><span><b>Six</b><small>New York</small></span></li>
+      <li data-k="theatre"><time>2023.06.29</time><span><b>Kimberly Akimbo</b><small>New York</small></span></li>
+      <li data-k="theatre"><time>2023.06.28</time><span><b>Parade</b><small>New York</small></span></li>
+      <li data-k="theatre"><time>2023.06.17</time><span><b>The Book of Mormon</b><small>San Francisco</small></span></li>
+      <li data-k="concert"><time>2023.06.13</time><span><b>TWICE</b><small>Oakland Arena</small></span></li>
+      <li data-k="comedy"><time>2023.05.11</time><span><b>Taylor Tomlinson</b><small>Oakland</small></span></li>
+      <li data-k="concert"><time>2023.04.16</time><span><b>RADWIMPS</b><small>San Jose Civic</small></span></li>
+      <li data-k="concert"><time>2023.03.02</time><span><b><span class="zh">林宥嘉</span><span class="en" lang="en">Yoga Lin</span></b><small>San Jose Center for the Performing Arts</small></span></li>
+      <li data-k="theatre"><time>2023.02.15</time><span><b>Dear Evan Hansen</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2023.01.31</time><span><b>Dear Evan Hansen</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2022.11.23</time><span><b>Frozen</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2022.08.19</time><span><b>Lion King</b><small>San Jose</small></span></li>
+      <li data-k="theatre"><time>2022.07.17</time><span><b>Prom</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2022.07.14</time><span><b>Come From Away</b><small>San Jose</small></span></li>
+      <li data-k="theatre"><time>2022.06.21</time><span><b>Hadestown</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2022.06.08</time><span><b>Dear Evan Hansen</b><small>San Jose</small></span></li>
+      <li data-k="theatre"><time>2022.04.20</time><span><b>Rent</b><small>Carmel-by-the-Sea</small></span></li>
+      <li data-k="comedy"><time>2022.01.21</time><span><b>Ronny Chieng</b><small>San Jose</small></span></li>
+      <li data-k="theatre"><time>2021.11.02</time><span><b>My Fair Lady</b><small>San Francisco</small></span></li>
+      <li data-k="theatre"><time>2021.08.25</time><span><b>Hamilton</b><small>San Francisco</small></span></li>
+      </ul>
+    </div>
+  </section>
 
   <!-- ACG -->
-  <div class="section-head"><h2 class="cjk">🦄 二次元是精神家园</h2></div>
-  <div class="badges">
-    <div class="badge">
-      <img class="badge-photo" src="../images/acg-saezuru.jpg" alt="鸣鸟不飞">
-      <span class="badge-text">
-        <span class="badge-group">鸣鸟不飞</span>
-      </span>
+  <section>
+    <div class="h-sec">
+      <h2><span class="zh">二次元是精神家园</span><span class="en" lang="en">Anime and manga are home</span></h2>
     </div>
-    <div class="badge">
-      <img class="badge-photo" src="../images/acg-frieren.jpg" alt="葬送的芙莉莲">
-      <span class="badge-text">
-        <span class="badge-group">葬送的芙莉莲</span>
-      </span>
+    <div class="body">
+      <div class="cast six">
+        <figure><img src="../images/acg-saezuru.jpg" alt="鸣鸟不飞" loading="lazy"><figcaption><b><span class="zh">鸣鸟不飞</span><span class="en" lang="en">Twittering Birds Never Fly</span></b></figcaption></figure>
+        <figure><img src="../images/acg-frieren.jpg" alt="葬送的芙莉莲" loading="lazy"><figcaption><b><span class="zh">葬送的芙莉莲</span><span class="en" lang="en">Frieren</span></b></figcaption></figure>
+        <figure><img src="../images/acg-ikoku.jpg" alt="他国日记" loading="lazy"><figcaption><b><span class="zh">他国日记</span><span class="en" lang="en">Journal with Witch</span></b></figcaption></figure>
+        <figure><img src="../images/acg-furuba.jpg" alt="水果篮子" loading="lazy"><figcaption><b><span class="zh">水果篮子</span><span class="en" lang="en">Fruits Basket</span></b></figcaption></figure>
+        <figure><img src="../images/acg-heated-rivalry.jpg" alt="Heated Rivalry" loading="lazy"><figcaption><b>Heated Rivalry</b></figcaption></figure>
+        <figure><img src="../images/acg-heartstopper.jpg" alt="Heartstopper" loading="lazy"><figcaption><b>Heartstopper</b></figcaption></figure>
+      </div>
     </div>
-    <div class="badge">
-      <img class="badge-photo" src="../images/acg-ikoku.jpg" alt="他国日记">
-      <span class="badge-text">
-        <span class="badge-group">他国日记</span>
-      </span>
-    </div>
-    <div class="badge">
-      <img class="badge-photo" src="../images/acg-furuba.jpg" alt="水果篮子">
-      <span class="badge-text">
-        <span class="badge-group">水果篮子</span>
-      </span>
-    </div>
-    <div class="badge">
-      <img class="badge-photo" src="../images/acg-heated-rivalry.jpg" alt="Heated Rivalry">
-      <span class="badge-text">
-        <span class="badge-group">Heated Rivalry</span>
-      </span>
-    </div>
-    <div class="badge">
-      <img class="badge-photo" src="../images/acg-heartstopper.jpg" alt="Heartstopper">
-      <span class="badge-text">
-        <span class="badge-group">Heartstopper</span>
-      </span>
-    </div>
-  </div>
+  </section>
 
   <!-- CREATIVE -->
-  <div class="section-head"><h2 class="cjk">🍻 创作是魔法</h2></div>
-  <div class="section-sub">世界树 / 原创</div>
-  <div class="badges" style="margin-bottom:12px;">
-    <div class="badge">
-      <img class="badge-photo" src="../images/creative-story.jpg" alt="普通故事">
-      <span class="badge-text">
-        <span class="badge-group">普通故事</span>
-      </span>
+  <section>
+    <div class="h-sec">
+      <h2><span class="zh">创作是魔法</span><span class="en" lang="en">Writing is magic</span></h2>
+    <p><span class="zh">世界树 / 原创</span><span class="en" lang="en">Worldbuilding / original fiction</span></p>
     </div>
-    <div class="badge">
-      <img class="badge-photo" src="../images/creative-space.jpg" alt="度量空间">
-      <span class="badge-text">
-        <span class="badge-group">度量空间</span>
-      </span>
+    <div class="body make">
+      <figure><img src="../images/creative-story.jpg" alt="普通故事" loading="lazy"><figcaption><b><span class="zh">普通故事</span><span class="en" lang="en">An Ordinary Story</span></b></figcaption></figure>
+      <figure><img src="../images/creative-space.jpg" alt="度量空间" loading="lazy"><figcaption><b><span class="zh">度量空间</span><span class="en" lang="en">Metric Space</span></b></figcaption></figure>
+      <div class="credits">
+        <a href="https://www.yimiwriting.com/" target="_blank" rel="noopener"><b><span class="zh">英文原创作品</span><span class="en" lang="en">Original fiction in English</span></b><span><span class="zh">大多是短文喔</span><span class="en" lang="en">Mostly short pieces</span></span></a>
+        <a href="https://archiveofourown.org/users/1mether/works" target="_blank" rel="noopener"><b>AO3</b><span><span class="zh">同人无差别堆放场！</span><span class="en" lang="en">Every fandom, all in one pile!</span></span></a>
+      </div>
     </div>
-  </div>
-  <a class="ticket-link" href="https://www.yimiwriting.com/" target="_blank" rel="noopener">
-      <span class="tl-code">EN</span>
-      <span class="tl-body">
-        <span class="tl-name">英文原创作品</span>
-        <span class="tl-desc">大多是短文喔</span>
-      </span>
-      <span class="tl-arrow">→</span>
-    </a>
-  <a class="ticket-link" href="https://archiveofourown.org/users/1mether/works" target="_blank" rel="noopener">
-      <span class="tl-code">AO3</span>
-      <span class="tl-body">
-        <span class="tl-name">AO3</span>
-        <span class="tl-desc">同人无差别堆放场！</span>
-      </span>
-      <span class="tl-arrow">→</span>
-    </a>
+  </section>
+</main>
 
-  <!-- FOOTER -->
-  <div class="footer">
-    <p>感谢你对我有兴趣！希望可以和你做朋友！</p>
-    <span class="stamp">Made with Love</span>
+<footer class="band">
+  <div class="page">
+    <p><span class="zh">感谢你对我有兴趣！<br>希望可以和你做朋友！</span><span class="en" lang="en">Thanks for being curious about me!<br>I hope we can be friends.</span></p>
+    <small>&copy; 2026 <span class="zh">乙醚</span><span class="en" lang="en">Ether</span></small>
   </div>
+</footer>
 
-</div>
+<script>
+// 中 / EN: ?lang= wins, then the visitor's last choice, then the browser language.
+(function () {
+  var root = document.documentElement, btn = document.getElementById('lang');
+  function set(l) {
+    root.dataset.lang = l;
+    root.lang = l === 'zh' ? 'zh-CN' : 'en';
+    document.title = root.getAttribute('data-title-' + l);
+  }
+  var q = new URLSearchParams(location.search).get('lang'), saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (err) {}
+  set(q === 'zh' || q === 'en' ? q : saved || (/^zh/i.test(navigator.language) ? 'zh' : 'en'));
+  btn.addEventListener('click', function () {
+    var l = root.dataset.lang === 'zh' ? 'en' : 'zh';
+    try { localStorage.setItem('lang', l); } catch (err) {}
+    set(l);
+  });
+})();
+</script>
+<script>
+// Show log: the <li> list is the only source. Counts, the year × month chart
+// and the filters are all built from it, so adding a show = adding one <li>.
+(function () {
+  var items = [].slice.call(document.querySelectorAll('#list li'));
+  if (!items.length) return;
+  var season = document.getElementById('season'), counts = { all: items.length };
+  var years = items.map(function (li) { return +li.querySelector('time').textContent.slice(0, 4); });
+  var y0 = Math.min.apply(null, years), y1 = Math.max.apply(null, years);
+  items.forEach(function (li) { counts[li.dataset.k] = (counts[li.dataset.k] || 0) + 1; });
+  document.querySelectorAll('.filters button').forEach(function (b) { b.querySelector('em').textContent = counts[b.dataset.k] || 0; });
+  document.querySelectorAll('[data-total]').forEach(function (el) { el.textContent = items.length; });
+  document.querySelectorAll('[data-since]').forEach(function (el) { el.textContent = y0; });
+
+  function el(cls, text) { var d = document.createElement('div'); d.className = cls; if (text != null) d.textContent = text; return d; }
+  season.appendChild(el('m'));
+  for (var m = 1; m <= 12; m++) season.appendChild(el('m', m));
+  var cells = {};
+  for (var y = y0; y <= y1; y++) {
+    season.appendChild(el('y', y));
+    for (m = 1; m <= 12; m++) season.appendChild(cells[y + '.' + m] = el('cell'));
+  }
+  items.slice().reverse().forEach(function (li, i) {
+    var t = li.querySelector('time').textContent, dot = document.createElement('span');
+    dot.className = 'dot'; dot.dataset.k = li.dataset.k;
+    dot.style.setProperty('--c', 'var(--c-' + li.dataset.k + ')');
+    dot.style.animationDelay = (200 + i * 9) + 'ms';
+    var b = li.querySelector('b'), z = b.querySelector('.zh');
+    dot.title = t + '  ' + (z ? z.textContent + ' / ' + b.querySelector('.en').textContent : b.textContent) + '  ' + li.querySelector('small').textContent;
+    cells[+t.slice(0, 4) + '.' + +t.slice(5, 7)].appendChild(dot);
+  });
+
+  document.querySelectorAll('.filters button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var k = b.dataset.k, all = k === 'all';
+      document.querySelectorAll('.filters button').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      season.classList.toggle('f', !all);
+      season.querySelectorAll('.dot').forEach(function (d) { d.classList.toggle('off', !all && d.dataset.k !== k); });
+      items.forEach(function (li) { li.hidden = !all && li.dataset.k !== k; });
+    });
+  });
+})();
+</script>
 </body>
 </html>
